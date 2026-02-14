@@ -1,0 +1,8 @@
+/* Services section styles */
+.service-card {
+    border-bottom: 3px solid transparent;
+}
+
+.service-card:hover {
+    border-bottom: 3px solid #ff6f00;
+}

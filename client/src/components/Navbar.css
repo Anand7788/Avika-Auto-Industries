@@ -1,0 +1,28 @@
+.navbar {
+    /* Additional custom styles if needed beyond MUI sx */
+}
+
+.scrolled {
+    /* Styles for when navbar is scrolled */
+}
+
+.navbar .MuiButton-root {
+    position: relative;
+}
+
+.navbar .MuiButton-root::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: #ff6f00;
+    /* Secondary color */
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.navbar .MuiButton-root:hover::after {
+    width: 80%;
+}
