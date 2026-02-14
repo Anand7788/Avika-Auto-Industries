@@ -46,7 +46,7 @@ const Contact = () => {
   };
 
   return (
-    <Box id="contact" sx={{ py: 10, bgcolor: '#0a1929' }}>
+    <Box id="contact" sx={{ pt: { xs: 2, md: 4 }, pb: { xs: 6, md: 10 }, bgcolor: '#0a1929' }}>
       <Container maxWidth="lg">
         <SectionHeader
             label="CONTACT US"
@@ -211,7 +211,8 @@ const Contact = () => {
                                         <Box>
                                             <Typography variant="caption" color="grey.500" display="block" fontWeight="bold">ADDRESS</Typography>
                                             <Typography variant="body1" color="white">
-                                                Plot No.74B, Street No.2C, Basai Chowk, Gurugram, Haryana, 122001
+                                                Khewat No-298,Garhi Harsaru 46,Garhi Harsaru, Near Flyover, Govt. Senior
+Secondary School. PNB Bank & ATM, Gurugram Haryana-122505, India
                                             </Typography>
                                         </Box>
                                     </Box>

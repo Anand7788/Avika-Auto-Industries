@@ -8,11 +8,11 @@ const About = () => {
   return (
     <Box id="about" sx={{ py: 10, bgcolor: 'background.paper' }}>
       <Container maxWidth="lg">
-        <Grid container spacing={8} alignItems="center">
+        <Grid container spacing={6} alignItems="flex-start">
           <Grid item xs={12} md={6}>
             <SectionHeader 
                 label="ABOUT US" 
-                title="Delivering Quality & Innovation in Manufacturing" 
+                title="Precision Engineering & Custom Manufacturing Solutions" 
                 center={false}
             />
             
@@ -23,12 +23,10 @@ const About = () => {
               transition={{ duration: 0.8 }}
             >
               <Typography variant="body1" paragraph sx={{ fontSize: '1.1rem', lineHeight: 1.8, color: 'text.secondary', mb: 3 }}>
-                We are <strong>Avika Auto Industries</strong>, a leading provider of precision engineering and custom manufacturing solutions. 
-                With over a decade of experience, we translate complex designs into high-quality physical components.
+                Avika Auto Industries, established in 2023, is a growing manufacturing company specializing in precision engineering and customized industrial solutions. We provide high-quality Jig & Fixtures, Dies & Tools, VMC machining, and aluminum profile structure systems tailored to specific production requirements.
               </Typography>
               <Typography variant="body1" paragraph sx={{ fontSize: '1.1rem', lineHeight: 1.8, color: 'text.secondary', mb: 4 }}>
-                Committed to excellence and customer satisfaction, our state-of-the-art facility is equipped to handle 
-                projects of any scale, ensuring timely delivery and superior precision.
+                Our team focuses on designing and manufacturing efficient production systems that improve workflow, accuracy, and productivity. We serve industries such as automotive, electronics, pharmaceutical, food processing, and logistics, delivering reliable solutions with a strong commitment to quality and customer satisfaction.
               </Typography>
               
               <Button 
@@ -50,31 +48,41 @@ const About = () => {
           </Grid>
           
           <Grid item xs={12} md={6}>
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8 }}
-            >
-              <Paper 
-                elevation={6}
-                sx={{ 
-                  borderRadius: 2, 
-                  overflow: 'hidden', 
-                  height: '100px',
-                  backgroundImage: 'url(https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?q=80&w=2574&auto=format&fit=crop)',
-                  backgroundSize: 'cover',
-                  backgroundPosition: 'center',
-                  position: 'relative'
-                }}
-              >
-                 <Box sx={{ 
-                     position: 'absolute', 
-                     top: 0, left: 0, right: 0, bottom: 0, 
-                     bgcolor: 'rgba(0,0,0,0.2)' 
-                 }} />
-              </Paper>
-            </motion.div>
+            <Grid container spacing={3}>
+                {[
+                    { title: "Who We Are", desc: "A skilled team of engineers dedicated to designing and manufacturing customized industrial systems." },
+                    { title: "What We Do", desc: "We convert ideas into practical manufacturing solutions and precision components." },
+                    { title: "How We Work", desc: "We collaborate closely with clients to understand requirements and deliver efficient, reliable solutions." }
+                ].map((item, index) => (
+                    <Grid item xs={12} key={index}>
+                        <motion.div
+                          initial={{ opacity: 0, x: 50 }}
+                          whileInView={{ opacity: 1, x: 0 }}
+                          viewport={{ once: true }}
+                          transition={{ duration: 0.5, delay: index * 0.2 }}
+                        >
+                            <Paper 
+                                elevation={2}
+                                sx={{ 
+                                    p: 3, 
+                                    borderRadius: 2,
+                                    borderLeft: '4px solid #FF6F00',
+                                    bgcolor: 'background.default',
+                                    transition: 'transform 0.3s ease',
+                                    '&:hover': { transform: 'translateX(10px)' }
+                                }}
+                            >
+                                <Typography variant="h6" fontWeight="bold" gutterBottom color="primary.main">
+                                    {item.title}
+                                </Typography>
+                                <Typography variant="body2" color="text.secondary" lineHeight={1.6}>
+                                    {item.desc}
+                                </Typography>
+                            </Paper>
+                        </motion.div>
+                    </Grid>
+                ))}
+            </Grid>
           </Grid>
         </Grid>
       </Container>

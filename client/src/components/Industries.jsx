@@ -13,16 +13,21 @@ const industries = [
 
 const Industries = () => {
     return (
-        <Box sx={{ py: 4, bgcolor: 'secondary.main', color: 'white' }}>
+        <Box sx={{ py: { xs: 2, md: 4 }, bgcolor: 'secondary.main', color: 'white' }}>
             <Container maxWidth="lg">
-                <Grid container spacing={4} alignItems="center" justifyContent="center">
+                <Grid container spacing={{ xs: 8, md: 4 }} alignItems="center" justifyContent="center">
                     {industries.map((item, index) => (
-                        <Grid item xs={12} sm={4} key={index}>
-                            <Stack direction="row" spacing={2} alignItems="center" justifyContent="center">
+                        <Grid item xs={4} sm={4} key={index}>
+                            <Stack 
+                                direction={{ xs: 'column', md: 'row' }} 
+                                spacing={{ xs: 1, md: 2 }} 
+                                alignItems="center" 
+                                justifyContent="center"
+                            >
                                 <Box sx={{ p: 1, bgcolor: 'rgba(255,255,255,0.2)', borderRadius: '50%' }}>
-                                    {item.icon}
+                                    {React.cloneElement(item.icon, { fontSize: 'inherit', sx: { fontSize: { xs: 24, md: 35 } } })}
                                 </Box>
-                                <Typography variant="h5" fontWeight="bold">
+                                <Typography variant="h5" fontWeight="bold" sx={{ fontSize: { xs: '0.75rem', md: '1.5rem' }, textAlign: 'center' }}>
                                     {item.name}
                                 </Typography>
                             </Stack>

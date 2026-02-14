@@ -101,10 +101,10 @@ const Navbar = () => {
             >
               <Box component="img" src="/logo_uploaded.jpg" alt="Avika Logo" sx={{ height: 50, mr: 1.5, borderRadius: '50%' }} />
               <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: '1px', color: theme.palette.text.primary, lineHeight: 1, display: { xs: 'none', sm: 'block' }, mr: 1 }}>
+                <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: '1px', color: theme.palette.text.primary, lineHeight: 1, mr: 1 }}>
                   AVIKA
                 </Typography>
-                <Typography component="span" sx={{ color: theme.palette.secondary.main, fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1px', display: { xs: 'none', sm: 'block' } }}>
+                <Typography component="span" sx={{ color: theme.palette.secondary.main, fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1px' }}>
                   AUTO INDUSTRIES
                 </Typography>
               </Box>
