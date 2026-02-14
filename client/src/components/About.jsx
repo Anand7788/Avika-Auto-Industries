@@ -23,7 +23,7 @@ const About = () => {
               transition={{ duration: 0.8 }}
             >
               <Typography variant="body1" paragraph sx={{ fontSize: '1.1rem', lineHeight: 1.8, color: 'text.secondary', mb: 3 }}>
-                We are <strong>Avika AutoIndustries</strong>, a leading provider of precision engineering and custom manufacturing solutions. 
+                We are <strong>Avika Auto Industries</strong>, a leading provider of precision engineering and custom manufacturing solutions. 
                 With over a decade of experience, we translate complex designs into high-quality physical components.
               </Typography>
               <Typography variant="body1" paragraph sx={{ fontSize: '1.1rem', lineHeight: 1.8, color: 'text.secondary', mb: 4 }}>

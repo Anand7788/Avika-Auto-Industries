@@ -4,7 +4,7 @@ import SectionHeader from './SectionHeader';
 import './Team.css';
 
 const teamMembers = [
-  { name: 'Nishu Raj', role: 'Contact Person', image: '/nishu.jpg' },
+  { name: 'Nishu Raj', role: 'Operations Head', image: '/nishu.jpg' },
   { name: 'Arjun Rawat', role: 'Contact Person', image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2574&auto=format&fit=crop' },
 ];
 
