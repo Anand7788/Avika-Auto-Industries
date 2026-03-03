@@ -6,6 +6,7 @@ import './Navbar.css';
 const navItems = [
   { label: 'Home', id: 'home' },
   { label: 'About', id: 'about' },
+  { label: 'Certifications', id: 'certifications' },
   { label: 'Services', id: 'services' },
   { label: 'Products', id: 'products' },
   { label: 'Team', id: 'team' },
@@ -99,7 +100,7 @@ const Navbar = () => {
                 letterSpacing: '1px'
               }}
             >
-              <Box component="img" src="/logo_uploaded.jpg" alt="Avika Logo" sx={{ height: 50, mr: 1.5, borderRadius: '50%' }} />
+              <Box component="img" src="/avika-logo.png" alt="Avika Logo" sx={{ height: 60, mr: 1.5, borderRadius: '8px' }} />
               <Box sx={{ display: 'flex', alignItems: 'center' }}>
                 <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: '1px', color: theme.palette.text.primary, lineHeight: 1, mr: 1 }}>
                   AVIKA

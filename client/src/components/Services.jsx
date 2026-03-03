@@ -11,29 +11,33 @@ import './Services.css';
 const servicesList = [
   {
     title: 'Jig and Fixture',
-    description: 'Manufacturing of high-precision Jigs and Fixtures for industrial applications.',
-    icon: <PrecisionManufacturingIcon sx={{ fontSize: 50, color: 'secondary.main' }} />
+    description: 'Custom-engineered jigs and fixtures designed to maximize manufacturing precision and operational efficiency.',
+    icon: <PrecisionManufacturingIcon sx={{ fontSize: 50, color: '#ff7a00' }} />,
+    image: '/Services_Images/jig-fixture.png'
   },
   {
     title: 'Die & Moulds',
-    description: 'Expert manufacturing of Dies and Moulds to meet rigorous specifications.',
-    icon: <BuildIcon sx={{ fontSize: 50, color: 'secondary.main' }} />
+    description: 'High-performance dies and molds developed for accuracy, durability, and consistent production output.',
+    icon: <BuildIcon sx={{ fontSize: 50, color: '#ff7a00' }} />,
+    image: '/Services_Images/Die-Moulds.webp'
   },
   {
     title: 'Fabrication Works',
-    description: 'Comprehensive fabrication services for custom metal structures.',
-    icon: <EngineeringIcon sx={{ fontSize: 50, color: 'secondary.main' }} />
+    description: 'Comprehensive industrial fabrication services delivering structural strength and precision craftsmanship.',
+    icon: <EngineeringIcon sx={{ fontSize: 50, color: '#ff7a00' }} />,
+    image: '/Services_Images/Fabrication-Works.jpg'
   },
   {
     title: 'Gauge VMC Work',
-    description: 'Precision VMC machining and Gauge work for quality assurance.',
-    icon: <FactCheckIcon sx={{ fontSize: 50, color: 'secondary.main' }} />
+    description: 'Advanced VMC machining and precision gauge solutions ensuring uncompromised dimensional accuracy.',
+    icon: <FactCheckIcon sx={{ fontSize: 50, color: '#ff7a00' }} />,
+    image: '/Services_Images/Gauge-VMC -Work.jpg'
   }
 ];
 
 const Services = () => {
     return (
-        <Box id="services" sx={{ py: 6, bgcolor: 'background.default' }}>
+        <Box id="services" sx={{ py: 12, bgcolor: 'background.default' }}>
             <Container maxWidth="lg">
                 <SectionHeader 
                     label="OUR SERVICES" 
@@ -44,7 +48,8 @@ const Services = () => {
                     sx={{ 
                         display: 'grid', 
                         gridTemplateColumns: { xs: '1fr', sm: '1fr 1fr', md: 'repeat(2, 1fr)' }, 
-                        gap: 4 
+                        gap: '30px', 
+                        mt: 4 
                     }}
                 >
                     {servicesList.map((service, index) => (
@@ -54,50 +59,66 @@ const Services = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
-                            style={{ height: '100%' }}
+                            style={{ height: '100%', display: 'flex' }}
                         >
                             <Card 
                                 elevation={0}
                                 sx={{ 
                                     height: '100%', 
-                                    bgcolor: '#132F4C', 
+                                    width: '100%',
+                                    bgcolor: '#102c44', 
                                     color: 'white',
                                     transition: 'all 0.3s ease',
-                                    borderRadius: 2,
+                                    borderRadius: '14px',
                                     display: 'flex',
                                     flexDirection: 'column',
                                     border: '1px solid rgba(255,255,255,0.05)',
+                                    boxShadow: '0 20px 40px rgba(0,0,0,0.4)',
+                                    overflow: 'hidden',
                                     '&:hover': {
                                         transform: 'translateY(-8px)',
-                                        boxShadow: '0 12px 24px rgba(0,0,0,0.3)',
-                                        bgcolor: '#173A5E',
-                                        borderColor: 'secondary.main',
-                                        borderBottom: '3px solid #ff6f00' // Moved hover style inline
                                     }
                                 }}
                             >
-                                <CardActionArea sx={{ height: '100%', p: 4 }}>
-                                    <Box display="flex" flexDirection="column" alignItems="center" textAlign="center" height="100%">
-                                        <Box 
-                                            sx={{ 
-                                                mb: 3, 
-                                                p: 2, 
-                                                bgcolor: 'rgba(255, 111, 0, 0.1)', 
-                                                borderRadius: '12px',
-                                                color: 'secondary.main',
-                                                transition: 'all 0.3s ease'
-                                            }}
-                                            className="service-icon"
-                                        >
-                                            {service.icon}
+                                <CardActionArea disableRipple sx={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'stretch', justifyContent: 'flex-start' }}>
+                                    
+                                    {/* Top Image Section */}
+                                    <Box 
+                                        component="img"
+                                        src={service.image}
+                                        alt={service.title}
+                                        loading="lazy"
+                                        sx={{
+                                            width: '100%',
+                                            height: '220px',
+                                            objectFit: 'cover',
+                                            borderRadius: '14px 14px 0 0',
+                                            display: 'block'
+                                        }}
+                                    />
+                                    
+                                    {/* Content Section Below Image */}
+                                    <CardContent sx={{ p: '25px 30px', flexGrow: 1, textAlign: 'left' }}>
+                                        <Box display="flex" alignItems="center" mb={1.5}>
+                                            <Box 
+                                                sx={{ 
+                                                    mr: 2, 
+                                                    display: 'flex', 
+                                                    alignItems: 'center', 
+                                                    justifyContent: 'center' 
+                                                }}
+                                            >
+                                                {service.icon}
+                                            </Box>
+                                            <Typography variant="h5" component="div" sx={{ color: '#ffffff', fontSize: '20px', fontWeight: 600, m: 0 }}>
+                                                {service.title}
+                                            </Typography>
                                         </Box>
-                                        <Typography gutterBottom variant="h5" component="div" fontWeight="bold" sx={{ mb: 2 }}>
-                                            {service.title}
-                                        </Typography>
-                                        <Typography variant="body1" color="text.secondary" sx={{ flexGrow: 1 }}>
+                                        <Typography variant="body1" sx={{ color: '#cbd5e1', fontSize: '14px', lineHeight: 1.6 }}>
                                             {service.description}
                                         </Typography>
-                                    </Box>
+                                    </CardContent>
+
                                 </CardActionArea>
                             </Card>
                         </motion.div>

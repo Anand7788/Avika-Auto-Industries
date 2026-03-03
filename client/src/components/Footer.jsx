@@ -63,7 +63,7 @@ const Footer = () => {
 
           <Grid item xs={12} md={4}>
             <Typography variant="h6" gutterBottom sx={{ fontWeight: 'bold' }}>
-              Contact Info
+              Headquarter Address
             </Typography>
             <Typography variant="body2" color="grey.400" paragraph>
               Plot No.74B, Street No.2C, Basai Chowk,<br />

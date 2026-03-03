@@ -15,7 +15,7 @@ const Industries = () => {
     return (
         <Box sx={{ py: { xs: 2, md: 4 }, bgcolor: 'secondary.main', color: 'white' }}>
             <Container maxWidth="lg">
-                <Grid container spacing={{ xs: 8, md: 4 }} alignItems="center" justifyContent="center">
+                <Grid container spacing={{ xs: 8, md: 30 }} alignItems="center" justifyContent="center">
                     {industries.map((item, index) => (
                         <Grid item xs={4} sm={4} key={index}>
                             <Stack 

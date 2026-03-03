@@ -2,10 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { Box, Container, Grid, Typography, Card, CardContent, CardMedia, useTheme, useMediaQuery, Fade } from '@mui/material';
 import SectionHeader from './SectionHeader';
 import './Team.css';
+import chandanImg from '../assets/team/Chandan.jpeg';
+import nishuImg from '../assets/team/nishu.jpg';
 
 const teamMembers = [
-  { name: 'Nishu Raj', role: 'Operations Head', image: '/nishu.jpg' },
-  { name: 'Arjun Rawat', role: 'Contact Person', image: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=2574&auto=format&fit=crop' },
+  { name: 'Nishu Raj', role: 'Operations Head', image: nishuImg },
+  { name: 'Chandan Kumar', role: 'Operator', image: chandanImg },
 ];
 
 const Team = () => {
@@ -28,7 +30,7 @@ const Team = () => {
       <Container maxWidth="lg">
         <SectionHeader 
             label="MEET OUR TEAM" 
-            title="Experienced Professionals" 
+            title="Where expertise meets precision and performance drives excellence."
         />
 
         <Grid container spacing={4} justifyContent="center" sx={{ minHeight: isMobile ? '400px' : 'auto' }}>

@@ -209,7 +209,7 @@ const Contact = () => {
                                     <Box display="flex" sx={{ mt: 1 }}>
                                         <LocationOnIcon color="secondary" sx={{ mr: 2, fontSize: 28 }} />
                                         <Box>
-                                            <Typography variant="caption" color="grey.500" display="block" fontWeight="bold">ADDRESS</Typography>
+                                            <Typography variant="caption" color="grey.500" display="block" fontWeight="bold">MANUFACTURING ADDRESS</Typography>
                                             <Typography variant="body1" color="white">
                                                 Khewat No-298,Garhi Harsaru 46,Garhi Harsaru, Near Flyover, Govt. Senior
 Secondary School. PNB Bank & ATM, Gurugram Haryana-122505, India

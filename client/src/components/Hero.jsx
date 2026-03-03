@@ -1,11 +1,24 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Box, Typography, Button, Container, Stack } from '@mui/material';
 import { motion } from 'framer-motion';
 import './Hero.css';
 
+import hero1 from '../assets/hero/hero1.avif';
+import hero2 from '../assets/hero/hero2.webp';
+import hero3 from '../assets/hero/hero3.avif';
+// import hero4 from '../assets/hero/hero4.avif';
+
+const images = [hero1, hero2, hero3];
+
 const Hero = () => {
-    // Using a placeholder image for now, similar to an industrial factory
-    const heroBg = "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2670&auto=format&fit=crop";
+    const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setCurrentImageIndex((prev) => (prev + 1) % images.length);
+        }, 5000);
+        return () => clearInterval(interval);
+    }, []);
 
     const scrollToContact = () => {
         document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
@@ -16,9 +29,6 @@ const Hero = () => {
             id="home"
             className="hero-section"
             sx={{
-                backgroundImage: `linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.7)), url(${heroBg})`,
-                backgroundSize: 'cover',
-                backgroundPosition: 'center',
                 height: '100vh',
                 display: 'flex',
                 alignItems: 'center',
@@ -26,7 +36,16 @@ const Hero = () => {
                 pt: { xs: 8, md: 0 } // Offset for navbar on mobile, centered on desktop
             }}
         >
-            <Container maxWidth="lg">
+            {images.map((img, index) => (
+                <div
+                    key={index}
+                    className={`hero-bg ${index === currentImageIndex ? 'active' : ''}`}
+                    style={{ backgroundImage: `url(${img})` }}
+                />
+            ))}
+            <div className="hero-overlay" />
+
+            <Container maxWidth="lg" sx={{ position: 'relative', zIndex: 10 }}>
                 <Box sx={{ maxWidth: '850px', mx: 'auto', textAlign: { xs: 'center', md: 'left' } }}>
                     <motion.div
                         initial={{ opacity: 0, y: 30 }}
