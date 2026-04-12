@@ -9,6 +9,7 @@ import ManufaturingFacilities from './components/ManufaturingFacilities';
 import Industries from './components/Industries';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import WhatsAppButton from './components/WhatsAppButton';
 import { Box } from '@mui/material';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
       <Industries />
       <Contact />
       <Footer />
+      <WhatsAppButton />
     </Box>
   );
 }

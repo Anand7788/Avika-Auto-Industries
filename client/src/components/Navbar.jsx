@@ -75,10 +75,10 @@ const Navbar = () => {
       elevation={scrolled ? 1 : 0} // Subtle shadow on scroll
       className={`navbar ${scrolled ? 'scrolled' : ''}`}
       sx={{ 
-        bgcolor: scrolled ? 'rgba(10, 25, 41, 0.95)' : 'transparent', // Glassmorphism-ish
-        backdropFilter: scrolled ? 'blur(10px)' : 'none',
+        bgcolor: scrolled ? 'rgba(255, 255, 255, 0.95)' : 'rgba(0,0,0,0.15)',
+        backdropFilter: scrolled ? 'blur(10px)' : 'blur(2px)',
         transition: 'all 0.3s ease',
-        borderBottom: scrolled ? '1px solid rgba(255,255,255,0.05)' : 'none',
+        borderBottom: scrolled ? '1px solid #E2E8F0' : 'none',
         py: scrolled ? 0.5 : 1
       }}
     >
@@ -100,12 +100,12 @@ const Navbar = () => {
                 letterSpacing: '1px'
               }}
             >
-              <Box component="img" src="/avika-logo.png" alt="Avika Logo" sx={{ height: 60, mr: 1.5, borderRadius: '8px' }} />
+              <Box component="img" src="/avika_logo.png" alt="Avika Logo" sx={{ height: 60, mr: 1.5, borderRadius: '8px' }} />
               <Box sx={{ display: 'flex', alignItems: 'center' }}>
-                <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: '1px', color: theme.palette.text.primary, lineHeight: 1, mr: 1 }}>
+                <Typography variant="h5" sx={{ fontWeight: 800, letterSpacing: '1px', color: '#FFFFFF', lineHeight: 1, mr: 1, textShadow: '0 1px 3px rgba(0,0,0,0.4)' }}>
                   AVIKA
                 </Typography>
-                <Typography component="span" sx={{ color: theme.palette.secondary.main, fontSize: '0.85rem', fontWeight: 600, letterSpacing: '1px' }}>
+                <Typography component="span" sx={{ color: '#ff6f00', fontSize: '0.85rem', fontWeight: 700, letterSpacing: '1px', textShadow: '0 1px 3px rgba(0,0,0,0.3)' }}>
                   AUTO INDUSTRIES
                 </Typography>
               </Box>
@@ -128,12 +128,13 @@ const Navbar = () => {
                   key={item.id} 
                   onClick={() => scrollToSection(item.id)}
                   sx={{ 
-                      color: 'text.primary', 
-                      fontWeight: 500,
+                      color: scrolled ? 'text.primary' : '#FFFFFF',
+                      fontWeight: 600,
                       mx: 0.5,
+                      textShadow: scrolled ? 'none' : '0 1px 4px rgba(0,0,0,0.5)',
                       '&:hover': {
                           color: 'secondary.main',
-                          bgcolor: 'rgba(255,111,0,0.08)'
+                          bgcolor: 'rgba(255,111,0,0.12)'
                       }
                   }}
                 >

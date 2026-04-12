@@ -24,14 +24,14 @@ const products = [
 
 const Products = () => {
     return (
-        <section id="products" className="py-16 bg-background-default">
+        <section id="products" className="py-16 bg-slate-50">
             <div className="container mx-auto px-4 max-w-6xl">
                 {/* Section Header */}
                 <div className="mb-10 text-center">
                     <span className="text-orange-500 font-semibold tracking-widest text-xs uppercase">
                         Our Products
                     </span>
-                    <h2 className="text-3xl font-bold mt-2 mb-4 tracking-tight text-white">
+                    <h2 className="text-3xl font-bold mt-2 mb-4 tracking-tight text-slate-900">
                         Precision Engineering Excellence
                     </h2>
                     <div className="w-16 h-1 bg-orange-500 rounded-full mx-auto" />
@@ -63,7 +63,7 @@ const ProductCard = ({ product }) => {
     return (
         <motion.div 
             whileHover={{ y: -8 }}
-            className="group relative bg-[#102c44] rounded-xl overflow-hidden border border-white/5 shadow-2xl flex flex-col h-[220px]"
+            className="group relative bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-md flex flex-col h-[400px] transition-shadow duration-300 hover:shadow-xl"
         >
             {/* Image Container - Matching Services Height */}
             <div className="relative h-full w-full overflow-hidden">
@@ -79,7 +79,7 @@ const ProductCard = ({ product }) => {
                             opacity: { duration: 0.8 },
                             scale: { duration: 4, ease: "linear" } 
                         }}
-                        className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        className="absolute inset-0 w-full h-full object-fill group-hover:scale-105 transition-transform duration-500"
                     />
                 </AnimatePresence>
 

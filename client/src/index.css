@@ -1,9 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-card: #102c44;
-  --color-brand-accent: #ff7a00;
-  --color-brand-text: #cbd5e1;
+  --color-brand-bg: #F8FAFC;
+  --color-brand-card: #FFFFFF;
+  --color-brand-accent: #ff6f00;
+  --color-brand-accent-hover: #e65c00;
+  --color-brand-text-primary: #0F172A;
+  --color-brand-text-secondary: #64748B;
+  --color-brand-border: #E2E8F0;
 }
 
 html {

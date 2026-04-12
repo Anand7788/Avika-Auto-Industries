@@ -62,14 +62,16 @@ const About = () => {
                           transition={{ duration: 0.5, delay: index * 0.2 }}
                         >
                             <Paper 
-                                elevation={2}
+                                elevation={0}
                                 sx={{ 
                                     p: 3, 
-                                    borderRadius: 2,
+                                    borderRadius: 3,
+                                    border: '1px solid #E2E8F0',
                                     borderLeft: '4px solid #FF6F00',
-                                    bgcolor: 'background.default',
-                                    transition: 'transform 0.3s ease',
-                                    '&:hover': { transform: 'translateX(10px)' }
+                                    bgcolor: '#F8FAFC',
+                                    boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)',
+                                    transition: 'transform 0.3s ease, box-shadow 0.3s ease',
+                                    '&:hover': { transform: 'translateX(10px)', boxShadow: '0 10px 15px -3px rgba(0,0,0,0.05)' }
                                 }}
                             >
                                 <Typography variant="h6" fontWeight="bold" gutterBottom color="primary.main">

@@ -54,13 +54,15 @@ const Hero = () => {
                     >
                         <Typography 
                             variant="h6" 
-                            color="secondary" 
+                            color="secondary"                            
                             gutterBottom 
                             sx={{ 
                                 letterSpacing: '4px', 
-                                fontWeight: 'bold', 
+                                fontWeight: 900, 
                                 mb: 2,
-                                fontSize: { xs: '0.9rem', md: '1.1rem' }
+                                fontSize: { xs: '0.9rem', md: '1.1rem' },
+                                color: '#ff6f00',
+                                textShadow: '0 2px 8px rgba(0,0,0,0.6)'
                             }}
                         >
                             AVIKA AUTO INDUSTRIES
@@ -68,14 +70,15 @@ const Hero = () => {
                         <Typography 
                             variant="h1" 
                             component="h1" 
-                            color="white"
                             sx={{ 
                                 mb: 3,
+                                color: '#FFFFFF',
                                 fontSize: { xs: '2.5rem', sm: '3.5rem', md: '4.5rem' },
                                 fontWeight: 900,
                                 textTransform: 'uppercase',
                                 letterSpacing: '-1px',
-                                lineHeight: { xs: 1.1, md: 1 }
+                                lineHeight: { xs: 1.1, md: 1 },
+                                textShadow: '0 2px 8px rgba(0,0,0,0.5)'
                             }}
                         >
                             Precision Engineering <span style={{ color: '#ff6f00' }}>Solutions</span>
@@ -89,14 +92,15 @@ const Hero = () => {
                     >
                         <Typography 
                             variant="h5" 
-                            color="grey.300"
                             sx={{ 
                                 mb: 5, 
-                                fontWeight: 300, 
+                                color: 'rgba(255,255,255,0.9)',
+                                fontWeight: 500, 
                                 fontStyle: 'italic',
                                 fontSize: { xs: '1.1rem', md: '1.5rem' },
                                 maxWidth: '700px',
-                                mx: { xs: 'auto', md: 0 }
+                                mx: { xs: 'auto', md: 0 },
+                                textShadow: '0 1px 6px rgba(0,0,0,0.5)'
                             }}
                         >
                             "A Complete House Of Mechanical Tools & Dies"
@@ -123,14 +127,13 @@ const Hero = () => {
                                     px: 5, 
                                     fontSize: '1.1rem',
                                     fontWeight: 'bold',
-                                    boxShadow: '0 8px 16px rgba(255,111,0,0.3)'
+                                    boxShadow: '0 8px 16px rgba(255,111,0,0.2)'
                                 }}
                             >
                                 Get A Quote
                             </Button>
                             <Button 
                                 variant="outlined" 
-                                color="inherit" 
                                 size="large"
                                 onClick={() => document.getElementById('about').scrollIntoView({ behavior: 'smooth' })}
                                 sx={{ 
@@ -138,13 +141,14 @@ const Hero = () => {
                                     px: 5, 
                                     fontSize: '1.1rem',
                                     fontWeight: 'bold',
-                                    borderColor: 'rgba(255,255,255,0.3)',
-                                    color: 'white',
+                                    borderWidth: '2px',
+                                    borderColor: 'rgba(255,255,255,0.8)',
+                                    color: '#FFFFFF',
                                     backdropFilter: 'blur(4px)',
                                     '&:hover': {
-                                        borderColor: '#ff6f00',
-                                        color: '#ff6f00',
-                                        bgcolor: 'rgba(255,111,0,0.05)'
+                                        borderColor: '#FFFFFF',
+                                        color: '#FFFFFF',
+                                        bgcolor: 'rgba(255,255,255,0.15)'
                                     }
                                 }}
                             >

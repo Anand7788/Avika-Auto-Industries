@@ -66,17 +66,17 @@ const Services = () => {
                                 sx={{ 
                                     height: '100%', 
                                     width: '100%',
-                                    bgcolor: '#102c44', 
-                                    color: 'white',
+                                    bgcolor: '#ffffff', 
                                     transition: 'all 0.3s ease',
-                                    borderRadius: '14px',
+                                    borderRadius: '16px',
                                     display: 'flex',
                                     flexDirection: 'column',
-                                    border: '1px solid rgba(255,255,255,0.05)',
-                                    boxShadow: '0 20px 40px rgba(0,0,0,0.4)',
+                                    border: '1px solid #E2E8F0',
+                                    boxShadow: '0 10px 15px -3px rgba(0,0,0,0.02), 0 4px 6px -4px rgba(0,0,0,0.02)',
                                     overflow: 'hidden',
                                     '&:hover': {
                                         transform: 'translateY(-8px)',
+                                        boxShadow: '0 20px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.01)',
                                     }
                                 }}
                             >
@@ -92,14 +92,14 @@ const Services = () => {
                                             width: '100%',
                                             height: '220px',
                                             objectFit: 'cover',
-                                            borderRadius: '14px 14px 0 0',
+                                            borderRadius: '16px 16px 0 0',
                                             display: 'block'
                                         }}
                                     />
                                     
                                     {/* Content Section Below Image */}
-                                    <CardContent sx={{ p: '25px 30px', flexGrow: 1, textAlign: 'left' }}>
-                                        <Box display="flex" alignItems="center" mb={1.5}>
+                                    <CardContent sx={{ p: '30px', flexGrow: 1, textAlign: 'left' }}>
+                                        <Box display="flex" alignItems="center" mb={2}>
                                             <Box 
                                                 sx={{ 
                                                     mr: 2, 
@@ -110,11 +110,11 @@ const Services = () => {
                                             >
                                                 {service.icon}
                                             </Box>
-                                            <Typography variant="h5" component="div" sx={{ color: '#ffffff', fontSize: '20px', fontWeight: 600, m: 0 }}>
+                                            <Typography variant="h5" component="div" sx={{ color: '#0F172A', fontSize: '20px', fontWeight: 700, m: 0 }}>
                                                 {service.title}
                                             </Typography>
                                         </Box>
-                                        <Typography variant="body1" sx={{ color: '#cbd5e1', fontSize: '14px', lineHeight: 1.6 }}>
+                                        <Typography variant="body1" sx={{ color: '#64748B', fontSize: '15px', lineHeight: 1.6 }}>
                                             {service.description}
                                         </Typography>
                                     </CardContent>

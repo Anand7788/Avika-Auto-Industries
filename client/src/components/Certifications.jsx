@@ -45,7 +45,7 @@ const Certifications = () => {
           content: '""',
           position: 'absolute',
           inset: 0,
-          background: 'linear-gradient(rgba(5, 20, 40, 0.92), rgba(5, 20, 40, 0.96))',
+          background: 'linear-gradient(rgba(248, 250, 252, 0.92), rgba(248, 250, 252, 0.96))', // slate-50 blur
           backdropFilter: 'blur(6px)',
           zIndex: 0
         }
@@ -60,11 +60,11 @@ const Certifications = () => {
             >
                 OUR CERTIFICATIONS
             </Typography>
-            <Typography variant="h3" color="#ffffff" sx={{ fontWeight: 700, mb: '10px' }}>
+            <Typography variant="h3" color="#0F172A" sx={{ fontWeight: 800, mb: '10px' }}>
                 Certifications & Registrations
             </Typography>
             <Divider sx={{ width: '60px', height: '3px', bgcolor: '#ff7a00', mx: 'auto', mt: 2, mb: 1.5 }} />
-            <Typography variant="body1" sx={{ color: 'rgba(255,255,255,0.75)', fontSize: '16px', mt: '10px' }}>
+            <Typography variant="body1" sx={{ color: '#64748B', fontSize: '16px', mt: '10px' }}>
                 Trusted & Government Recognized Manufacturing Partner
             </Typography>
         </Box>
@@ -87,11 +87,11 @@ const Certifications = () => {
               style={{ display: 'flex', width: '100%', height: '100%' }}
             >
               <Card 
+                elevation={0}
                 sx={{ 
-                  bgcolor: 'rgba(20, 45, 70, 0.95)', 
-                  border: '1px solid rgba(255,255,255,0.05)',
-                  boxShadow: '0 20px 40px rgba(0,0,0,0.45)',
-                  backdropFilter: 'blur(10px)',
+                  bgcolor: '#ffffff', 
+                  border: '1px solid #E2E8F0',
+                  boxShadow: '0 4px 6px -1px rgba(0,0,0,0.05)',
                   width: '100%',
                   display: 'flex',
                   flexDirection: 'column',
@@ -102,16 +102,16 @@ const Certifications = () => {
                   transition: 'all 0.3s ease',
                   '&:hover': {
                       transform: 'translateY(-6px)',
-                      boxShadow: '0 35px 60px rgba(0,0,0,0.6)'
+                      boxShadow: '0 10px 20px -5px rgba(0,0,0,0.1)'
                   }
                 }}
               >
                 <CardContent sx={{ flexGrow: 1, p: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
                   {cert.icon}
-                  <Typography variant="h6" color="white" sx={{ fontSize: '20px', fontWeight: 600, letterSpacing: '0.5px', mb: 1 }}>
+                  <Typography variant="h6" color="#0F172A" sx={{ fontSize: '20px', fontWeight: 700, letterSpacing: '0.5px', mb: 1 }}>
                       {cert.title}
                   </Typography>
-                  <Typography variant="body2" sx={{ color: 'rgba(255,255,255,0.75)', lineHeight: 1.6, mb: cert.subText ? 1 : '20px', flexGrow: 1 }}>
+                  <Typography variant="body2" sx={{ color: '#64748B', lineHeight: 1.6, mb: cert.subText ? 1 : '20px', flexGrow: 1 }}>
                       {cert.description}
                   </Typography>
                   {cert.subText && (

@@ -11,10 +11,10 @@ const Footer = () => {
     <Box
       component="footer"
       sx={{
-        bgcolor: '#05101a',
-        color: 'white',
+        bgcolor: '#F8FAFC',
+        color: '#0F172A',
         py: 6,
-        borderTop: '1px solid #1e293b'
+        borderTop: '1px solid #E2E8F0'
       }}
     >
       <Container maxWidth="lg">
@@ -23,7 +23,7 @@ const Footer = () => {
             <Typography variant="h6" gutterBottom sx={{ fontWeight: 'bold' }}>
               AVIKA <span style={{ color: '#ff6f00', fontSize: '0.8em' }}>AUTOINDUSTRIES</span>
             </Typography>
-            <Typography variant="body2" color="grey.400">
+            <Typography variant="body2" color="#64748B">
               Precision Engineering Solutions for Industry.
               Delivering Quality & Innovation in Manufacturing.
             </Typography>
@@ -50,10 +50,10 @@ const Footer = () => {
                   key={item} 
                   component="button"
                   variant="body2" 
-                  color="grey.400" 
+                  color="#64748B" 
                   underline="hover"
                   onClick={() => document.getElementById(item.toLowerCase()).scrollIntoView({ behavior: 'smooth' })}
-                  sx={{ textAlign: 'left' }}
+                  sx={{ textAlign: 'left', '&:hover': { color: '#ff6f00' } }}
                 >
                   {item}
                 </Link>
@@ -63,26 +63,27 @@ const Footer = () => {
 
           <Grid item xs={12} md={4}>
             <Typography variant="h6" gutterBottom sx={{ fontWeight: 'bold' }}>
-              Headquarter Address
+              Registered Office Address
             </Typography>
-            <Typography variant="body2" color="grey.400" paragraph>
-              Plot No.74B, Street No.2C, Basai Chowk,<br />
-              Gurugram, Haryana, 122001, India
+            <Typography variant="body2" color="#64748B" paragraph>
+              Plot No. 74B, Street No. 2C<br />
+              Basai Enclave Part-I<br />
+              Gurugram, Haryana, India
             </Typography>
-            <Typography variant="body2" color="grey.400">
+            <Typography variant="body2" color="#64748B">
               Phone: +91 9650415243, +91 9718558836
             </Typography>
-            <Typography variant="body2" color="grey.400">
+            <Typography variant="body2" color="#64748B">
               Email: avikaautoindustries@gmail.com
             </Typography>
-            <Typography variant="body2" color="grey.400" sx={{ mt: 1 }}>
+            <Typography variant="body2" color="#64748B" sx={{ mt: 1 }}>
               GSTIN: 06JBYPS7841K1ZE
             </Typography>
           </Grid>
         </Grid>
         
-        <Box mt={5} pt={3} borderTop="1px solid #1e293b" textAlign="center">
-            <Typography variant="body2" color="grey.500">
+        <Box mt={5} pt={3} borderTop="1px solid #E2E8F0" textAlign="center">
+            <Typography variant="body2" color="#94A3B8">
                 &copy; {new Date().getFullYear()} Avika Auto Industries. All Rights Reserved.
             </Typography>
         </Box>
