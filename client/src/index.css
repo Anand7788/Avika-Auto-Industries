@@ -1,3 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-card: #102c44;
+  --color-brand-accent: #ff7a00;
+  --color-brand-text: #cbd5e1;
+}
+
 html {
   scroll-behavior: smooth;
 }

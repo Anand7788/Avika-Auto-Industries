@@ -1,0 +1,64 @@
+import React from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+
+// Using placeholder names. Replace these with actual images in public/machine image/
+const machines = [
+  { id: 1, image: "/machine image/1.jpeg" },
+  { id: 2, image: "/machine image/2.jpeg" },
+  { id: 3, image: "/machine image/3.jpeg" },
+  { id: 4, image: "/machine image/4.jpeg" }
+];
+
+const ManufaturingFacilities = () => {
+    return (
+        <section id="manufacturing" className="py-16 bg-background-default">
+            <div className="container mx-auto px-4 max-w-6xl">
+                {/* Section Header */}
+                <div className="mb-10 text-center">
+                    <span className="text-orange-500 font-semibold tracking-widest text-xs uppercase">
+                        Our Setup
+                    </span>
+                    <h2 className="text-3xl font-bold mt-2 mb-4 tracking-tight text-white">
+                        Manufacturing Facilities
+                    </h2>
+                    <div className="w-16 h-1 bg-orange-500 rounded-full mx-auto" />
+                </div>
+
+                {/* Grid Layout - 2 Columns (Matching Services/Products) */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    {machines.map((machine) => (
+                        <MachineCard key={machine.id} machine={machine} />
+                    ))}
+                </div>
+            </div>
+        </section>
+    );
+};
+
+const MachineCard = ({ machine }) => {
+    return (
+        <motion.div 
+            whileHover={{ y: -8 }}
+            className="group relative bg-[#102c44] rounded-xl overflow-hidden border border-white/5 shadow-2xl flex flex-col h-[220px]"
+        >
+            <div className="relative h-full w-full overflow-hidden bg-white/5">
+                <AnimatePresence mode="wait">
+                    <motion.img
+                        src={machine.image}
+                        alt={`Machine ${machine.id}`}
+                        initial={{ opacity: 0, scale: 1.15 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        exit={{ opacity: 0 }}
+                        transition={{ 
+                            opacity: { duration: 0.8 },
+                            scale: { duration: 4, ease: "linear" } 
+                        }}
+                        className="absolute inset-0 w-full h-full object-fill group-hover:scale-105 transition-transform duration-500"
+                    />
+                </AnimatePresence>
+            </div>
+        </motion.div>
+    );
+};
+
+export default ManufaturingFacilities;

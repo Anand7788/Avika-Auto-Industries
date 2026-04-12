@@ -45,7 +45,7 @@ const Footer = () => {
               Quick Links
             </Typography>
             <Box display="flex" flexDirection="column" gap={1}>
-              {['Home', 'About', 'Services', 'Products', 'Team', 'Contact'].map((item) => (
+              {['Home', 'About', 'Services', 'Products', 'Contact'].map((item) => (
                 <Link 
                   key={item} 
                   component="button"
@@ -70,7 +70,7 @@ const Footer = () => {
               Gurugram, Haryana, 122001, India
             </Typography>
             <Typography variant="body2" color="grey.400">
-              Phone: +91 9650415243, +91 8929415243
+              Phone: +91 9650415243, +91 9718558836
             </Typography>
             <Typography variant="body2" color="grey.400">
               Email: avikaautoindustries@gmail.com

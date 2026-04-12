@@ -5,8 +5,8 @@ import About from './components/About';
 import Certifications from './components/Certifications';
 import Services from './components/Services';
 import Products from './components/Products';
+import ManufaturingFacilities from './components/ManufaturingFacilities';
 import Industries from './components/Industries';
-import Team from './components/Team';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import { Box } from '@mui/material';
@@ -20,8 +20,8 @@ function App() {
       <Certifications />
       <Services />
       <Products />
+      <ManufaturingFacilities />
       <Industries />
-      <Team />
       <Contact />
       <Footer />
     </Box>

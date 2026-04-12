@@ -9,7 +9,7 @@ const navItems = [
   { label: 'Certifications', id: 'certifications' },
   { label: 'Services', id: 'services' },
   { label: 'Products', id: 'products' },
-  { label: 'Team', id: 'team' },
+  { label: 'Manufacturing', id: 'manufacturing' },
 ];
 
 const Navbar = () => {

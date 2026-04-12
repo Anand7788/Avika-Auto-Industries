@@ -31,7 +31,7 @@ const servicesList = [
     title: 'Gauge VMC Work',
     description: 'Advanced VMC machining and precision gauge solutions ensuring uncompromised dimensional accuracy.',
     icon: <FactCheckIcon sx={{ fontSize: 50, color: '#ff7a00' }} />,
-    image: '/Services_Images/Gauge-VMC -Work.jpg'
+    image: '/Services_Images/Gauge-VMC -Work.jpeg'
   }
 ];
 
